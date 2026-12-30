@@ -1,0 +1,36 @@
+# Benchmark data, model outputs and local runs
+/data/
+/runs/
+/models/
+/checkpoints/
+/logs/
+/wandb/
+/results/
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+*.pkl
+*.log
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Local environments, caches and credentials
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.pem
+*.key
